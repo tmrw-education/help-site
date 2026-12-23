@@ -87,7 +87,6 @@ Public help site for the **tmrw education platform**. Docusaurus static site on 
 
 ## User Preferences
 
-- Communication: caveman mode (terse) is active this session for chat; code/commits/PRs stay normal prose.
 - Publish only what is live and real (user, 2026-10-26): no "coming soon" pages or products, no pages written from demos or intended behaviour until verified, no promises about features being built. Park such content as drafts or hidden blocks instead of deleting it.
 
 ## Child DOX Index
